@@ -1,0 +1,16 @@
+{
+  "created_utc": "2026-12-04T11:45:44Z",
+  "fold_sizes": [
+    2709,
+    2711,
+    2708,
+    2710,
+    2709
+  ],
+  "hash": "085938c55b80b0d677be3160b1ed8312a3b92ea6bc8293d3a67d20326599e5d5",
+  "method": "StratifiedGroupKFold(y=intent, groups=normalize(text), shuffle=True)",
+  "n_folds": 5,
+  "n_groups": 13034,
+  "n_rows": 13547,
+  "seed": 42
+}

@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "defaultMode": "acceptEdits",
+    "allow": [
+      "Bash(uv run *)",
+      "Bash(uv sync)",
+      "Bash(uv sync *)",
+      "Bash(uv add *)",
+      "Bash(uv lock)",
+      "Bash(uv lock *)",
+      "Bash(kaggle competitions list *)",
+      "Bash(kaggle competitions files *)",
+      "Bash(kaggle competitions download *)",
+      "Bash(kaggle competitions leaderboard *)",
+      "Bash(kaggle competitions submissions *)",
+      "Bash(git status)",
+      "Bash(git status *)",
+      "Bash(git diff)",
+      "Bash(git diff *)",
+      "Bash(git log)",
+      "Bash(git log *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(ls)",
+      "Bash(ls *)",
+      "Bash(unzip *)",
+      "Bash(shasum *)",
+      "WebFetch(domain:www.kaggle.com)",
+      "WebFetch(domain:huggingface.co)",
+      "WebSearch",
+      "Bash(npm run check)",
+      "Bash(tasklist *)",
+      "Bash(npm ls *)",
+      "mcp__Claude_Browser__read_console_messages",
+      "mcp__Claude_Browser__get_page_text",
+      "mcp__Claude_Browser__tabs_context",
+      "mcp__Claude_Browser__read_network_requests",
+      "mcp__Claude_Browser__find",
+      "mcp__Claude_Browser__preview_list",
+      "mcp__Claude_Browser__read_page",
+      "mcp__Claude_Browser__preview_logs"
+    ],
+    "ask": [
+      "Bash(kaggle competitions submit *)",
+      "Bash(uv run kaggle competitions submit *)",
+      "Bash(git push)",
+      "Bash(git push *)"
+    ],
+    "deny": [
+      "Bash(git push --force *)",
+      "Bash(git push -f *)",
+      "Bash(git push * --force)",
+      "Bash(git push * --force *)",
+      "Bash(git push * -f)",
+      "Bash(git push * -f *)",
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Bash(cat .env)",
+      "Bash(cat .env*)",
+      "Read(~/.kaggle/**)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"$CLAUDE_PROJECT_DIR/.claude/hooks/guard_submit.py\""
+          }
+        ]
+      }
+    ]
+  }
+}
