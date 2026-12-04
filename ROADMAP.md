@@ -6,7 +6,7 @@ Se marca `[x]` sólo cuando la casilla está hecha y comprobada.
 | Fase | Fecha objetivo | Estado |
 |---|---|---|
 | F0 · Preparar | | En curso: faltan reglas literales |
-| F1 · Línea base | | En curso: falta el primer envío |
+| F1 · Línea base | | Hecha |
 | F2 · Modelos distintos | | Pendiente |
 | F3 · Ensemble | | Pendiente |
 | F4 · Envíos finales | 11-12-2026 | Pendiente |
@@ -25,7 +25,7 @@ Se marca `[x]` sólo cuando la casilla está hecha y comprobada.
 
 - [x] Primer modelo TF-IDF + LogisticRegression con CV OOF registrada. (04-12-2026)
 - [x] Revisión del `leakage-auditor` sobre folds, entrenamiento y envío. (04-12-2026)
-- [ ] Primer envío validado (con mi OK) y fila en `SUBMISSIONS.md`.
+- [x] Primer envío validado (con mi OK) y fila en `SUBMISSIONS.md`. (04-12-2026)
 
 ## F2 · Modelos distintos
 

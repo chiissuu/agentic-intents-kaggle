@@ -8,9 +8,9 @@ Umbrales del LB privado. Los valores aparecen en el leaderboard.
 
 | Referencia | Nota | LB público | LB privado |
 |---|---|---|---|
-| `base_submission` | 6 | | |
-| `mid_submission` | 8 | | |
-| `top_submission` | 10 | | |
+| `base_submission` | 6 | 0.8202 | |
+| `mid_submission` | 8 | 0.8641 | |
+| `top_submission` | 10 | 0.8801 | |
 
 ## Envíos
 
@@ -21,3 +21,4 @@ Umbrales del LB privado. Los valores aparecen en el leaderboard.
 
 | Fecha (UTC) | Exp | Commit | CV | LB público | LB − CV | LB privado | SHA-256 | Final | Notas |
 |---|---|---|---|---|---|---|---|---|---|
+| 2026-12-04 12:31 | tfidf_lr_word | 867b09e | 0.8138 | 0.8244 | +0.0106 | | 49b5cf01e37d893a372ac95a26812661bedc0a6340d3936c426fae8d9514444c | | Primer envío (ref 59347862). Supera base en LB público; lejos de mid/top. |

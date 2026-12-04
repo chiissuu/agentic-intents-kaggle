@@ -16,7 +16,7 @@ Lo que no esté confirmado aquí se trata como desconocido.
 | Participación | Individual |
 | Plazo | Del lunes 30-11-2026 al viernes 11-12-2026, 23:59 (hora de Madrid) |
 | LB público / privado | 40 % / 60 % del test |
-| Envíos por día | Pendiente (confirmar en la página de reglas) |
+| Envíos por día | 10 (el CLI indicó «9 submissions remaining today» tras el primer envío del 04-12-2026; falta confirmarlo con el texto de las reglas) |
 | Envíos finales seleccionables | Pendiente (confirmar en la página de reglas) |
 | Nota | Umbrales del LB privado: `base_submission` → 6, `mid_submission` → 8, `top_submission` → 10 |
 
